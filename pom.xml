@@ -31,11 +31,11 @@
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
-        <!-- Apache HttpClient 5 with HTTP/2 support -->
+
         <dependency>
             <groupId>org.apache.httpcomponents.client5</groupId>
             <artifactId>httpclient5</artifactId>
-            <version>${httpclient5.version}</version>
+            <version>5.3.1</version>
         </dependency>
 
         <!-- HTTP/2 support for Apache HttpClient -->
